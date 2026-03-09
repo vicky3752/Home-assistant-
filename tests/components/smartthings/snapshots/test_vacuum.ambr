@@ -1,5 +1,5 @@
 # serializer version: 1
-# name: test_all_entities[da_rvc_map_01011][vacuum.robot_vacuum-entry]
+# name: test_all_entities[da_rvc_map_01011][vacuum.robot_vacuum_2-entry]
   EntityRegistryEntrySnapshot({
     'aliases': set({
     }),
@@ -19,7 +19,7 @@
     'disabled_by': None,
     'domain': 'vacuum',
     'entity_category': None,
-    'entity_id': 'vacuum.robot_vacuum',
+    'entity_id': 'vacuum.robot_vacuum_2',
     'has_entity_name': True,
     'hidden_by': None,
     'icon': None,
@@ -42,7 +42,7 @@
     'unit_of_measurement': None,
   })
 # ---
-# name: test_all_entities[da_rvc_map_01011][vacuum.robot_vacuum-state]
+# name: test_all_entities[da_rvc_map_01011][vacuum.robot_vacuum_2-state]
   StateSnapshot({
     'attributes': ReadOnlyDict({
       'fan_speed': 'maximum',
@@ -56,7 +56,7 @@
       'supported_features': <VacuumEntityFeature: 12340>,
     }),
     'context': <ANY>,
-    'entity_id': 'vacuum.robot_vacuum',
+    'entity_id': 'vacuum.robot_vacuum_2',
     'last_changed': <ANY>,
     'last_reported': <ANY>,
     'last_updated': <ANY>,

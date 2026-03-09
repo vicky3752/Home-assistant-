@@ -538,7 +538,7 @@
     'state': 'off',
   })
 # ---
-# name: test_all_entities[da_ref_normal_01001][switch.refrigerator_cubed_ice-entry]
+# name: test_all_entities[da_ref_normal_01001][switch.refrigerator_cubed_ice_2-entry]
   EntityRegistryEntrySnapshot({
     'aliases': set({
     }),
@@ -551,7 +551,7 @@
     'disabled_by': None,
     'domain': 'switch',
     'entity_category': None,
-    'entity_id': 'switch.refrigerator_cubed_ice',
+    'entity_id': 'switch.refrigerator_cubed_ice_2',
     'has_entity_name': True,
     'hidden_by': None,
     'icon': None,
@@ -574,20 +574,20 @@
     'unit_of_measurement': None,
   })
 # ---
-# name: test_all_entities[da_ref_normal_01001][switch.refrigerator_cubed_ice-state]
+# name: test_all_entities[da_ref_normal_01001][switch.refrigerator_cubed_ice_2-state]
   StateSnapshot({
     'attributes': ReadOnlyDict({
       'friendly_name': 'Refrigerator Cubed ice',
     }),
     'context': <ANY>,
-    'entity_id': 'switch.refrigerator_cubed_ice',
+    'entity_id': 'switch.refrigerator_cubed_ice_2',
     'last_changed': <ANY>,
     'last_reported': <ANY>,
     'last_updated': <ANY>,
     'state': 'on',
   })
 # ---
-# name: test_all_entities[da_ref_normal_01001][switch.refrigerator_power_cool-entry]
+# name: test_all_entities[da_ref_normal_01001][switch.refrigerator_power_cool_2-entry]
   EntityRegistryEntrySnapshot({
     'aliases': set({
     }),
@@ -600,7 +600,7 @@
     'disabled_by': None,
     'domain': 'switch',
     'entity_category': <EntityCategory.CONFIG: 'config'>,
-    'entity_id': 'switch.refrigerator_power_cool',
+    'entity_id': 'switch.refrigerator_power_cool_2',
     'has_entity_name': True,
     'hidden_by': None,
     'icon': None,
@@ -623,20 +623,20 @@
     'unit_of_measurement': None,
   })
 # ---
-# name: test_all_entities[da_ref_normal_01001][switch.refrigerator_power_cool-state]
+# name: test_all_entities[da_ref_normal_01001][switch.refrigerator_power_cool_2-state]
   StateSnapshot({
     'attributes': ReadOnlyDict({
       'friendly_name': 'Refrigerator Power cool',
     }),
     'context': <ANY>,
-    'entity_id': 'switch.refrigerator_power_cool',
+    'entity_id': 'switch.refrigerator_power_cool_2',
     'last_changed': <ANY>,
     'last_reported': <ANY>,
     'last_updated': <ANY>,
     'state': 'off',
   })
 # ---
-# name: test_all_entities[da_ref_normal_01001][switch.refrigerator_power_freeze-entry]
+# name: test_all_entities[da_ref_normal_01001][switch.refrigerator_power_freeze_2-entry]
   EntityRegistryEntrySnapshot({
     'aliases': set({
     }),
@@ -649,7 +649,7 @@
     'disabled_by': None,
     'domain': 'switch',
     'entity_category': <EntityCategory.CONFIG: 'config'>,
-    'entity_id': 'switch.refrigerator_power_freeze',
+    'entity_id': 'switch.refrigerator_power_freeze_2',
     'has_entity_name': True,
     'hidden_by': None,
     'icon': None,
@@ -672,13 +672,13 @@
     'unit_of_measurement': None,
   })
 # ---
-# name: test_all_entities[da_ref_normal_01001][switch.refrigerator_power_freeze-state]
+# name: test_all_entities[da_ref_normal_01001][switch.refrigerator_power_freeze_2-state]
   StateSnapshot({
     'attributes': ReadOnlyDict({
       'friendly_name': 'Refrigerator Power freeze',
     }),
     'context': <ANY>,
-    'entity_id': 'switch.refrigerator_power_freeze',
+    'entity_id': 'switch.refrigerator_power_freeze_2',
     'last_changed': <ANY>,
     'last_reported': <ANY>,
     'last_updated': <ANY>,
@@ -1273,7 +1273,7 @@
     'state': 'off',
   })
 # ---
-# name: test_all_entities[da_wm_dw_01011][switch.dishwasher_sanitize-entry]
+# name: test_all_entities[da_wm_dw_01011][switch.dishwasher_sanitize_2-entry]
   EntityRegistryEntrySnapshot({
     'aliases': set({
     }),
@@ -1286,7 +1286,7 @@
     'disabled_by': None,
     'domain': 'switch',
     'entity_category': <EntityCategory.CONFIG: 'config'>,
-    'entity_id': 'switch.dishwasher_sanitize',
+    'entity_id': 'switch.dishwasher_sanitize_2',
     'has_entity_name': True,
     'hidden_by': None,
     'icon': None,
@@ -1309,20 +1309,20 @@
     'unit_of_measurement': None,
   })
 # ---
-# name: test_all_entities[da_wm_dw_01011][switch.dishwasher_sanitize-state]
+# name: test_all_entities[da_wm_dw_01011][switch.dishwasher_sanitize_2-state]
   StateSnapshot({
     'attributes': ReadOnlyDict({
       'friendly_name': 'Dishwasher Sanitize',
     }),
     'context': <ANY>,
-    'entity_id': 'switch.dishwasher_sanitize',
+    'entity_id': 'switch.dishwasher_sanitize_2',
     'last_changed': <ANY>,
     'last_reported': <ANY>,
     'last_updated': <ANY>,
     'state': 'off',
   })
 # ---
-# name: test_all_entities[da_wm_dw_01011][switch.dishwasher_speed_booster-entry]
+# name: test_all_entities[da_wm_dw_01011][switch.dishwasher_speed_booster_2-entry]
   EntityRegistryEntrySnapshot({
     'aliases': set({
     }),
@@ -1335,7 +1335,7 @@
     'disabled_by': None,
     'domain': 'switch',
     'entity_category': <EntityCategory.CONFIG: 'config'>,
-    'entity_id': 'switch.dishwasher_speed_booster',
+    'entity_id': 'switch.dishwasher_speed_booster_2',
     'has_entity_name': True,
     'hidden_by': None,
     'icon': None,
@@ -1358,13 +1358,13 @@
     'unit_of_measurement': None,
   })
 # ---
-# name: test_all_entities[da_wm_dw_01011][switch.dishwasher_speed_booster-state]
+# name: test_all_entities[da_wm_dw_01011][switch.dishwasher_speed_booster_2-state]
   StateSnapshot({
     'attributes': ReadOnlyDict({
       'friendly_name': 'Dishwasher Speed booster',
     }),
     'context': <ANY>,
-    'entity_id': 'switch.dishwasher_speed_booster',
+    'entity_id': 'switch.dishwasher_speed_booster_2',
     'last_changed': <ANY>,
     'last_reported': <ANY>,
     'last_updated': <ANY>,

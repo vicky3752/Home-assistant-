@@ -53,7 +53,7 @@
     'state': 'on',
   })
 # ---
-# name: test_all_entities[hw_q80r_soundbar][media_player.soundbar-entry]
+# name: test_all_entities[hw_q80r_soundbar][media_player.soundbar_2-entry]
   EntityRegistryEntrySnapshot({
     'aliases': set({
     }),
@@ -74,7 +74,7 @@
     'disabled_by': None,
     'domain': 'media_player',
     'entity_category': None,
-    'entity_id': 'media_player.soundbar',
+    'entity_id': 'media_player.soundbar_2',
     'has_entity_name': True,
     'hidden_by': None,
     'icon': None,
@@ -97,7 +97,7 @@
     'unit_of_measurement': None,
   })
 # ---
-# name: test_all_entities[hw_q80r_soundbar][media_player.soundbar-state]
+# name: test_all_entities[hw_q80r_soundbar][media_player.soundbar_2-state]
   StateSnapshot({
     'attributes': ReadOnlyDict({
       'device_class': 'speaker',
@@ -117,7 +117,7 @@
       'volume_level': 0.01,
     }),
     'context': <ANY>,
-    'entity_id': 'media_player.soundbar',
+    'entity_id': 'media_player.soundbar_2',
     'last_changed': <ANY>,
     'last_reported': <ANY>,
     'last_updated': <ANY>,
